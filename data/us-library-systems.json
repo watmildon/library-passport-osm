@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-04","sourceDate":"2026-12-04","boundary":"United States (OSM relation 148838)","totalSystems":2625},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-05","sourceDate":"2026-12-05","boundary":"United States (OSM relation 148838)","totalSystems":2625},
 "systems": [
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
 {"name":"Chicago Public Library","mode":"wikidata","value":"Q1060421","count":82},
@@ -102,7 +102,6 @@
 {"name":"Great River Regional Library","mode":"wikidata","value":"Q5599882","count":10},
 {"name":"Huntsville-Madison County Public Libraries","mode":"wikidata","value":"Q69469610","count":10},
 {"name":"Kent State University","mode":"wikidata","value":"Q1473615","count":10},
-{"name":"Lake County Public Library","mode":"wikidata","value":"Q69475060","count":10},
 {"name":"Lexington County Public Library","mode":"wikidata","value":"Q69490393","count":10},
 {"name":"Louisville Free Public Library","mode":"operator","value":"Louisville Free Public Library","count":10},
 {"name":"Madison Public Library","mode":"operator","value":"Madison Public Library","count":10},
@@ -117,6 +116,7 @@
 {"name":"Jackson District Library","mode":"operator","value":"Jackson District Library","count":9},
 {"name":"Jefferson County Public Library","mode":"wikidata","value":"Q69470275","count":9},
 {"name":"Kanawha County Public Library","mode":"wikidata","value":"Q69495450","count":9},
+{"name":"Lake County Public Library","mode":"wikidata","value":"Q69475060","count":9},
 {"name":"Loudoun County Public Library","mode":"wikidata","value":"Q17018960","count":9},
 {"name":"Middle Georgia Regional Library System","mode":"wikidata","value":"Q6841433","count":9},
 {"name":"Richmond Public Library","mode":"wikidata","value":"Q69493382","count":9},
