@@ -1,12 +1,12 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-05","sourceDate":"2026-12-05","boundary":"United States (OSM relation 148838)","totalSystems":2625},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-06","sourceDate":"2026-12-06","boundary":"United States (OSM relation 148838)","totalSystems":2625},
 "systems": [
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
 {"name":"Chicago Public Library","mode":"wikidata","value":"Q1060421","count":82},
 {"name":"New York Public Library","mode":"wikidata","value":"Q219555","count":74},
 {"name":"Los Angeles Public Library","mode":"wikidata","value":"Q4817385","count":73},
 {"name":"North Country Library System","mode":"wikidata","value":"Q128798933","count":66},
-{"name":"Queens Public Library","mode":"wikidata","value":"Q1337750","count":64},
+{"name":"Queens Public Library","mode":"wikidata","value":"Q1337750","count":65},
 {"name":"Brooklyn Public Library","mode":"wikidata","value":"Q1198796","count":55},
 {"name":"Free Library of Philadelphia","mode":"wikidata","value":"Q3087288","count":54},
 {"name":"Miami-Dade Public Library System","mode":"wikidata","value":"Q6827243","count":51},
