@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-06","sourceDate":"2026-12-06","boundary":"United States (OSM relation 148838)","totalSystems":2625},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-07","sourceDate":"2026-12-07","boundary":"United States (OSM relation 148838)","totalSystems":2626},
 "systems": [
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
 {"name":"Chicago Public Library","mode":"wikidata","value":"Q1060421","count":82},
@@ -219,6 +219,7 @@
 {"name":"Aurora Public Library","mode":"wikidata","value":"Q20064927","count":4},
 {"name":"Bellingham Public Library","mode":"wikidata","value":"Q69494136","count":4},
 {"name":"Bowdoin College","mode":"operator","value":"Bowdoin College","count":4},
+{"name":"Brown County Public Library","mode":"wikidata","value":"Q69487516","count":4},
 {"name":"Brown University","mode":"operator","value":"Brown University","count":4},
 {"name":"Butte County Library","mode":"wikidata","value":"Q66369312","count":4},
 {"name":"Calvert County Public Library","mode":"operator","value":"Calvert County Public Library","count":4},
@@ -389,7 +390,6 @@
 {"name":"Boone County Library","mode":"operator","value":"Boone County Library","count":2},
 {"name":"Boston College","mode":"operator","value":"Boston College","count":2},
 {"name":"Boston University","mode":"operator","value":"Boston University","count":2},
-{"name":"Brown County Public Library","mode":"wikidata","value":"Q69487516","count":2},
 {"name":"Buckeye Public Library","mode":"wikidata","value":"Q69469950","count":2},
 {"name":"Burbank Public Library","mode":"wikidata","value":"Q66369309","count":2},
 {"name":"Cabarrus County","mode":"operator","value":"Cabarrus County","count":2},
@@ -1237,6 +1237,7 @@
 {"name":"Dubuque County","mode":"operator","value":"Dubuque County","count":1},
 {"name":"Duchesne County","mode":"operator","value":"Duchesne County","count":1},
 {"name":"Duke University Marine Lab","mode":"operator","value":"Duke University Marine Lab","count":1},
+{"name":"Duluth Art Institute","mode":"operator","value":"Duluth Art Institute","count":1},
 {"name":"Dunklin County Library","mode":"operator","value":"Dunklin County Library","count":1},
 {"name":"Dunlawton Plantation and Sugar Mill","mode":"operator","value":"Dunlawton Plantation and Sugar Mill","count":1},
 {"name":"Durham County Government","mode":"operator","value":"Durham County Government","count":1},
