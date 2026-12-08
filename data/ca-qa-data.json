@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-07","country":"CA","sourceDate":"2026-12-07","sourceModified":"2026-12-07T23:04:47Z","totalLibraries":2303,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-08","country":"CA","sourceDate":"2026-12-08","sourceModified":"2026-12-08T21:29:33Z","totalLibraries":2303,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -2011,7 +2011,7 @@
 ["Bibliothèque de Québec","w",179553335,"Bibliothèque Romain-Langlois",10,510,-71.3182,46.8073],
 ["Corporation of the City of Sault Ste. Marie","w",180656075,"James L. McIntyre Centennial Library",8,495,-84.3297,46.5061],
 [null,"w",183199712,"Evergreen Regional Library",2,0,-96.985,50.6334],
-["Innisfil Public Library","w",183479014,"Innisfil Public Library - Lakeshore Branch",8,8,-79.5482,44.3143],
+["Innisfil Public Library","w",183479014,"Innisfil Public Library - Lakeshore Branch",8,12,-79.5482,44.3143],
 ["Edmonton Public Library","w",183852831,"Whitemud Crossing Library EPL",0,124,-113.5016,53.4795],
 [null,"w",184174433,"Melville Public Library",4,485,-60.3132,53.2968],
 ["Hamilton Public Library","w",184304884,"Hamilton Public Library - Sherwood Branch",8,253,-79.8287,43.2266],
