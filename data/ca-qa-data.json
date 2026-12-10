@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-08","country":"CA","sourceDate":"2026-12-08","sourceModified":"2026-12-08T21:29:33Z","totalLibraries":2303,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-10","country":"CA","sourceDate":"2026-12-10","sourceModified":"2026-12-10T00:14:25Z","totalLibraries":2304,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -1769,6 +1769,7 @@
 [null,"n",14367591912,"Bibliothèque de Cloutier",10,0,-79.1509,48.0099],
 [null,"n",14368341801,"Bibliothèque Joséphine-Marchand et Le Studio (Chomedy)",10,353,-73.7442,45.5491],
 [null,"n",14410810410,"Eastern Counties Regional Library (ECRL)",6,0,-61.3547,45.6179],
+[null,"n",14472406799,"Nanton Municipal Library",0,0,-113.7743,50.3484],
 ["University of British Columbia Library","r",1420041,"Woodward Library",1,507,-123.2476,49.2646],
 [null,"r",3031106,null,1,0,-123.4745,48.4341],
 [null,"r",9072451,"Queen Elizabeth II Library",4,0,-52.7345,47.5717],
