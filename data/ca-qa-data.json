@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-10","country":"CA","sourceDate":"2026-12-10","sourceModified":"2026-12-10T00:14:25Z","totalLibraries":2304,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-11","country":"CA","sourceDate":"2026-12-11","sourceModified":"2026-12-11T02:46:34Z","totalLibraries":2304,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -1368,7 +1368,7 @@
 [null,"n",7924345836,"Bibliothèque Réjean Ducharme",10,481,-73.1334,46.0653],
 ["Waterloo Public Library","n",7935712615,"Waterloo Public Library - John M. Harper Branch",8,495,-80.5712,43.4746],
 [null,"n",7996117132,"Plaster Rock Public-School Library",3,224,-67.3917,46.9134],
-[null,"n",8026451493,"Windsor Public Library Central Branch",8,480,-83.0398,42.3183],
+[null,"n",8026451493,"Windsor Public Library Central Branch",8,487,-83.0342,42.3174],
 ["Alfred Plantagenet Public Library","n",8043323459,"Alfred Plantagenet Public Library - Wendover Branch",8,108,-75.1196,45.5704],
 ["Alfred Plantagenet Public Library","n",8075951029,"Alfred Plantagenet Public Library - Alfred Branch",8,108,-74.8878,45.5557],
 ["Southeast Regional Library","n",8087096116,"Redvers Public Library Branch",11,106,-101.6985,49.5699],

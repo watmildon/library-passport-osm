@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-10","sourceDate":"2026-12-10","boundary":"United States (OSM relation 148838)","totalSystems":2628},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-11","sourceDate":"2026-12-11","boundary":"United States (OSM relation 148838)","totalSystems":2629},
 "systems": [
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
 {"name":"Chicago Public Library","mode":"wikidata","value":"Q1060421","count":82},
@@ -1582,6 +1582,7 @@
 {"name":"Lee University","mode":"operator","value":"Lee University","count":1},
 {"name":"Leeds Public Library","mode":"operator","value":"Leeds Public Library","count":1},
 {"name":"Lehi City","mode":"operator","value":"Lehi City","count":1},
+{"name":"Lehigh Carbon Community College","mode":"wikidata","value":"Q15242208","count":1},
 {"name":"Leigh High School","mode":"operator","value":"Leigh High School","count":1},
 {"name":"Leisure World","mode":"wikidata","value":"Q6520314","count":1},
 {"name":"Leon County","mode":"operator","value":"Leon County","count":1},
