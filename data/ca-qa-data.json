@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-11","country":"CA","sourceDate":"2026-12-11","sourceModified":"2026-12-11T02:46:34Z","totalLibraries":2304,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-12","country":"CA","sourceDate":"2026-12-12","sourceModified":"2026-12-12T02:38:45Z","totalLibraries":2303,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -974,7 +974,7 @@
 ["Vancouver Island Public Library","n",5183024844,"VIRL: Port Hardy Branch",1,511,-127.4925,50.721],
 [null,"n",5189640458,"Bibliothèque à livres ouverts",10,487,-73.5619,45.5243],
 ["County of Brant Public Library","n",5198651915,"County of Brant Public Library - Burford Branch",8,105,-80.4261,43.1021],
-["Casselman Public Library","n",5201303754,"Casselman Public Library",8,108,-75.0865,45.3157],
+["Casselman Public Library","n",5201303754,"Casselman Public Library",8,110,-75.0854,45.3165],
 ["The Nation Public Library","n",5201303755,"The Nation Public Library - Limoges Branch",8,108,-75.2634,45.3504],
 ["The Nation Public Library","n",5201303756,"St-Albert Branch",8,108,-75.1167,45.2572],
 [null,"n",5206979247,"T. S. Rendall Library",0,103,-113.2672,51.7082],
@@ -1703,7 +1703,6 @@
 ["Municipalité de Saint-Norbert","n",13460843565,"Bibliothèque Ubaldine-Dauphin",10,104,-73.3122,46.1678],
 [null,"n",13461969220,"Chinook Regional Library",11,228,-108.3853,49.2071],
 ["University of Toronto","n",13465075328,"Music Library",8,26,-79.3947,43.6669],
-[null,"n",13505440524,null,8,0,-75.0854,45.3166],
 ["Bibliothèque de Québec","n",13509602201,"Bibliothèque de Saint-Sauveur",10,255,-71.2377,46.8117],
 [null,"n",13516249302,"Street book box",2,0,-96.7722,49.504],
 [null,"n",13523412753,"Nellie Langford Rowell Library",8,0,-79.5031,43.7757],
@@ -1914,7 +1913,7 @@
 ["Ville de Shawinigan","w",101761439,"Bibliothèque Saint-Jean-des-Piles",10,140,-72.7404,46.692],
 [null,"w",101908184,"Anne-Marie Filteau",10,4,-71.2946,46.7357],
 ["Oshawa Public Libraries","w",102216900,"Oshawa Public Libraries - McLaughlin Branch",8,492,-78.8651,43.8948],
-["Simon Fraser University","w",102371244,"WAC Bennett Library",1,510,-122.9188,49.2796],
+["Simon Fraser University","w",102371244,"W.A.C. Bennett Library",1,510,-122.9188,49.2796],
 ["Carleton Place Public Library","w",102512846,"Carleton Place Public Library",8,364,-76.1439,45.1397],
 ["Burnaby Public Library","w",102657338,"BPL: Tommy Douglas Library",1,511,-122.9523,49.2188],
 [null,"w",102968820,"South Interlake Regional Library",2,0,-97.2621,50.3885],
@@ -2718,7 +2717,6 @@
 {"d":"wheatland.sk.ca","total":2,"untagged":1,"op":"Wheatland Regional Library","wd":null,"st":[11]}
 ],
 "unnamedPairs": [
-{"osm":"n13505440524","st":8,"lon":-75.0854,"lat":45.3166,"match":{"osm":"n5201303754","n":"Casselman Public Library","op":"Casselman Public Library","lon":-75.0865,"lat":45.3157,"dist":129}},
 {"osm":"n4232997993","st":1,"lon":-126.6635,"lat":49.915,"match":{"osm":"n11824319869","n":"VIRL: Tahsis Branch","op":"Vancouver Island Public Library","lon":-126.6639,"lat":49.916,"dist":121}},
 {"osm":"n4856635664","st":8,"lon":-92.8368,"lat":49.7834,"match":{"osm":"w493776485","n":"Dryden Public Library","lon":-92.8367,"lat":49.7834,"dist":1,"in":1}},
 {"osm":"w1374503010","st":8,"lon":-80.4604,"lat":44.5543,"match":{"osm":"n7766251423","n":"L.E. Shore Library","op":"The Blue Mountains Public Library","lon":-80.4604,"lat":44.5542,"dist":5,"in":1}},
@@ -2883,7 +2881,7 @@
 {"sysKey":"Brockville Public Library","fscskey":"ON-L0088","state":"ON","qid":null,"qidConfirmed":false,"branches":[{"osm":"w649722265","lat":44.589357,"lon":-75.6862299,"plsName":"Brockville","dist":3,"tags":{"addr:city":"Brockville"},"conflicts":[]}]},
 {"sysKey":"Cariboo Regional District Library","fscskey":"BC-cariboo-regional-district-library-system","state":"BC","qid":null,"qidConfirmed":false,"branches":[{"osm":"n3789950331","lat":52.9793253,"lon":-122.4937329,"plsName":"Quesnel Branch","dist":13,"tags":{"addr:city":"Quesnel"},"conflicts":[{"key":"addr:housenumber","osm":"101 - #410","pls":"101"},{"key":"addr:street","osm":"Kinchant Street","pls":"- #410 Kinchant Street"}]}]},
 {"sysKey":"Carleton Place Public Library","fscskey":"ON-L0048","state":"ON","qid":null,"qidConfirmed":false,"branches":[{"osm":"w102512846","lat":45.1397292,"lon":-76.1438947,"plsName":"Carleton Place","dist":5,"tags":{"addr:city":"Carleton Place"},"conflicts":[]}]},
-{"sysKey":"Casselman Public Library","fscskey":"ON-L0107","state":"ON","qid":null,"qidConfirmed":false,"branches":[{"osm":"n5201303754","lat":45.3156936,"lon":-75.0864599,"plsName":"Casselman","dist":42,"tags":{"addr:city":"Casselman"},"conflicts":[{"key":"addr:street","osm":"Brebeuf Street","pls":"Rue Brebeuf C.p. 340"}]}]},
+{"sysKey":"Casselman Public Library","fscskey":"ON-L0107","state":"ON","qid":null,"qidConfirmed":false,"branches":[{"osm":"n5201303754","lat":45.3165496,"lon":-75.0853842,"plsName":"Casselman","dist":101,"tags":{"addr:city":"Casselman"},"conflicts":[{"key":"addr:street","osm":"Brebeuf Street","pls":"Rue Brebeuf C.p. 340"}]}]},
 {"sysKey":"City of Port Moody","fscskey":"BC-port-moody-public-library","state":"BC","qid":"Q776261","qidConfirmed":true,"branches":[{"osm":"n2531431715","lat":49.2825169,"lon":-122.8296495,"plsName":"Port Moody Public Library","dist":18,"tags":{"addr:city":"Port Moody"},"conflicts":[]}]},
 {"sysKey":"Collingwood Public Library","fscskey":"ON-L0066","state":"ON","qid":null,"qidConfirmed":false,"branches":[{"osm":"w235074193","lat":44.5009406,"lon":-80.2148794,"plsName":"Collingwood","dist":33,"tags":{"addr:housenumber":"55","addr:street":"St. Marie Street","addr:city":"Collingwood"},"conflicts":[]}]},
 {"sysKey":"Cornwall Public Library","fscskey":"ON-L0047","state":"ON","qid":null,"qidConfirmed":false,"branches":[{"osm":"w425316475","lat":45.0191232,"lon":-74.7271576,"plsName":"Cornwall","dist":4,"tags":{"addr:city":"Cornwall"},"conflicts":[{"key":"addr:street","osm":"Second Street East","pls":"2nd Street East"}]}]},

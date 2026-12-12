@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838","generated":"2026-12-11","country":"US","sourceDate":"2026-12-11","sourceModified":"2026-12-11T02:40:21Z","totalLibraries":19408,"totalSystems":2642,"plsFiscalYear":"2023"},
+"meta": {"source":"Overpass, US boundary relation 148838","generated":"2026-12-12","country":"US","sourceDate":"2026-12-12","sourceModified":"2026-12-12T02:31:28Z","totalLibraries":19406,"totalSystems":2642,"plsFiscalYear":"2023"},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alabama","Alaska","American Samoa","Arizona","Arkansas","California","Colorado","Connecticut","Delaware","District of Columbia","Florida","Georgia","Guam","Hawaii","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana","Maine","Maryland","Massachusetts","Michigan","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Northern Mariana Islands","Ohio","Oklahoma","Oregon","Pennsylvania","Puerto Rico","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","United States Virgin Islands","Utah","Vermont","Virginia","Washington","West Virginia","Wisconsin","Wyoming"],
 "systems": [
@@ -5234,7 +5234,6 @@
 ["Schenectady County Historical Society","n",368051159,"Grems-Doolittle Library",34,8,-73.9496,42.8172],
 [null,"n",368067071,"Madison Public Library",15,0,-90.1518,38.6809],
 [null,"n",368067227,"Educational Media Center",15,0,-88.9899,40.5088],
-[null,"n",368067340,"Allerton Public Library",15,482,-88.5716,40.0264],
 [null,"n",368067548,"Nicholas Wing Library",15,2,-88.0996,41.8698],
 ["Northwestern University","n",368067602,"Northwestern University Law Library",15,488,-87.6173,41.8965],
 [null,"n",368067668,"Howard Colman Library",15,0,-89.0195,42.2706],
@@ -5411,7 +5410,6 @@
 [null,"n",368161656,"Gladys Harrington Library",47,0,-96.6947,29.6586],
 [null,"n",368161657,"Gilbreath Memorial Library",47,0,-95.2858,31.4907],
 [null,"n",368161659,"Gladys Johnson Ritchie Public Library",47,0,-98.1681,33.0343],
-[null,"n",368161660,"Grand Prairie Memorial Library",47,0,-97.0172,29.8333],
 [null,"n",368161661,"Childress Public Library",47,0,-100.2067,29.5822],
 [null,"n",368161662,"Centennial Memorial Library",47,0,-98.8192,30.3405],
 [null,"n",368161666,"Cisco Public Library",47,0,-98.9833,32.3881],
@@ -22343,7 +22341,6 @@
 {"d":"actonmemoriallibrary.org","total":2,"untagged":2,"op":null,"wd":null,"st":[23]},
 {"d":"alamancelibraries.org","total":2,"untagged":2,"op":null,"wd":null,"st":[35]},
 {"d":"alexanderlibrary.org","total":2,"untagged":2,"op":null,"wd":null,"st":[35]},
-{"d":"allertonpubliclibrary.org","total":2,"untagged":2,"op":null,"wd":null,"st":[15]},
 {"d":"amesfreelibrary.org","total":2,"untagged":2,"op":null,"wd":null,"st":[23]},
 {"d":"anselm.edu","total":2,"untagged":2,"op":null,"wd":null,"st":[31]},
 {"d":"aopld.org","total":2,"untagged":2,"op":null,"wd":null,"st":[15]},
