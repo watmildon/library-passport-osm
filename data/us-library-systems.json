@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-12","sourceDate":"2026-12-12","boundary":"United States (OSM relation 148838)","totalSystems":2629},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-13","sourceDate":"2026-12-13","boundary":"United States (OSM relation 148838)","totalSystems":2630},
 "systems": [
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
 {"name":"Chicago Public Library","mode":"wikidata","value":"Q1060421","count":82},
@@ -1683,6 +1683,7 @@
 {"name":"Methodist University","mode":"operator","value":"Methodist University","count":1},
 {"name":"Metro Nashville","mode":"operator","value":"Metro Nashville","count":1},
 {"name":"Metropolitan Library System of Oklahoma County","mode":"operator","value":"Metropolitan Library System of Oklahoma County","count":1},
+{"name":"Metropolitan State University","mode":"wikidata","value":"Q6825262","count":1},
 {"name":"Miami-Dade College","mode":"wikidata","value":"Q3027788","count":1},
 {"name":"Michigan State University","mode":"operator","value":"Michigan State University","count":1},
 {"name":"Michigan Technological University","mode":"operator","value":"Michigan Technological University","count":1},

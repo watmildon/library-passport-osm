@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-12","country":"CA","sourceDate":"2026-12-12","sourceModified":"2026-12-12T02:38:45Z","totalLibraries":2303,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-13","country":"CA","sourceDate":"2026-12-13","sourceModified":"2026-12-13T01:21:19Z","totalLibraries":2303,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -2527,7 +2527,7 @@
 [null,"w",868026147,"TNRL: Savona Library",1,359,-120.8423,50.7537],
 [null,"w",873109256,"Bibliothèque de Sainte-Anne-des-Lacs",10,483,-74.1248,45.8629],
 [null,"w",886044944,"Bibliothèque municipale de Grande-Rivière",10,0,-64.4952,48.4026],
-["Hamilton Public Library","w",904503749,"Hamilton Public Library - Red Hill Branch",8,504,-79.7719,43.2304],
+["Hamilton Public Library","w",904503749,"Hamilton Public Library - Red Hill Branch",8,511,-79.7719,43.2304],
 [null,"w",905466085,"Water Valley School House & Public Library",0,0,-114.6113,51.5033],
 [null,"w",907900676,"Alberton Public Library",9,0,-64.0681,46.8132],
 [null,"w",909174716,"Bibliothèque Louis-Landry",10,224,-73.5367,46.2287],
@@ -2707,7 +2707,7 @@
 {"d":"pgpl.ca","total":2,"untagged":2,"op":null,"wd":null,"st":[1]},
 {"d":"westerncounties.ca","total":2,"untagged":2,"op":null,"wd":null,"st":[6]},
 {"d":"yukon.ca","total":2,"untagged":2,"op":null,"wd":null,"st":[12]},
-{"d":"hpl.ca","total":10,"untagged":1,"op":"Hamilton Public Library","wd":"Q5645111","st":[8]},
+{"d":"hpl.ca","total":11,"untagged":1,"op":"Hamilton Public Library","wd":"Q5645111","st":[8]},
 {"d":"library.utoronto.ca","total":4,"untagged":1,"op":"University of Toronto","wd":"Q180865","st":[8]},
 {"d":"bramptonlibrary.ca","total":3,"untagged":1,"op":"Brampton Library","wd":null,"st":[8]},
 {"d":"lillooet.bc.libraries.coop","total":3,"untagged":1,"op":"Lillooet Area Library Association","wd":null,"st":[1]},
