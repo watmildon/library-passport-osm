@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-13","country":"CA","sourceDate":"2026-12-13","sourceModified":"2026-12-13T01:21:19Z","totalLibraries":2303,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-14","country":"CA","sourceDate":"2026-12-14","sourceModified":"2026-12-14T01:04:02Z","totalLibraries":2303,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -1161,7 +1161,7 @@
 [null,"n",6819067163,null,4,0,-55.5942,49.9615],
 [null,"n",6849274374,"M&DPL: Lena Schultz Reading Room (LSRR)",1,359,-121.0208,53.7477],
 [null,"n",6938548662,"Dora Drinkwater Community Library",1,0,-124.8172,49.5362],
-["London Public Library","n",7007095026,"London Public Library - Jalna",8,120,-81.2284,42.9314],
+["London Public Library","n",7007095026,"London Public Library - Jalna",8,124,-81.2284,42.9314],
 ["London Public Library","n",7009958833,"London Public Library - Bostwick",8,120,-81.2882,42.9376],
 ["Lambton County Library","n",7012701587,"Lambton County Library - Grand Bend",8,505,-81.7547,43.3102],
 ["Lambton County Library","n",7020944327,"Lambton County Library - Point Edward",8,505,-82.4135,42.9982],
@@ -1462,7 +1462,7 @@
 [null,"n",10024202531,"Charlottetown Library Learning Centre",9,487,-63.1273,46.2331],
 [null,"n",10057091415,null,10,0,-61.8222,50.1862],
 [null,"n",10057136005,null,10,0,-64.1428,50.2694],
-[null,"n",10198378266,"Bibliothèque de Brossard Georgette-Lepage",10,480,-73.4682,45.4551],
+[null,"n",10198378266,"Bibliothèque de Brossard Georgette-Lepage",10,482,-73.4682,45.4551],
 [null,"n",10288279393,"Lakeshore Library Branch",8,0,-82.7575,42.2836],
 ["Réseau BIBLIO Abitibi-Témiscamingue-Nord-du-Québec","n",10303337804,"Bibliothèque de Lebel-sur-Quévillon",10,495,-76.9755,49.0521],
 [null,"n",10307369148,"Sioux Narrows Public Library",8,0,-94.0936,49.4066],

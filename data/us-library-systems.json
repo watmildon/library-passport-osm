@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-13","sourceDate":"2026-12-13","boundary":"United States (OSM relation 148838)","totalSystems":2630},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-14","sourceDate":"2026-12-14","boundary":"United States (OSM relation 148838)","totalSystems":2631},
 "systems": [
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
 {"name":"Chicago Public Library","mode":"wikidata","value":"Q1060421","count":82},
@@ -702,6 +702,7 @@
 {"name":"Berkeley County Library System","mode":"operator","value":"Berkeley County Library System","count":1},
 {"name":"Berkeley High School","mode":"operator","value":"Berkeley High School","count":1},
 {"name":"Berks County Public Libraries","mode":"wikidata","value":"Q30271590","count":1},
+{"name":"Berkshire Historical Society","mode":"operator","value":"Berkshire Historical Society","count":1},
 {"name":"Bethel College","mode":"operator","value":"Bethel College","count":1},
 {"name":"Bethel University","mode":"operator","value":"Bethel University","count":1},
 {"name":"Bethlehem Area Public Library","mode":"operator","value":"Bethlehem Area Public Library","count":1},
@@ -1049,6 +1050,7 @@
 {"name":"City of Portland","mode":"operator","value":"City of Portland","count":1},
 {"name":"City of Presidio","mode":"operator","value":"City of Presidio","count":1},
 {"name":"City of Rapid City","mode":"operator","value":"City of Rapid City","count":1},
+{"name":"City of Richland Center","mode":"operator","value":"City of Richland Center","count":1},
 {"name":"City of Richland Hills","mode":"operator","value":"City of Richland Hills","count":1},
 {"name":"City of Riverside","mode":"operator","value":"City of Riverside","count":1},
 {"name":"City of Roslyn","mode":"operator","value":"City of Roslyn","count":1},
@@ -1967,7 +1969,6 @@
 {"name":"Rich Hill Memorial Library","mode":"wikidata","value":"Q69481112","count":1},
 {"name":"Richards Memorial Library","mode":"wikidata","value":"Q69478030","count":1},
 {"name":"Richie County","mode":"operator","value":"Richie County","count":1},
-{"name":"Richland Center","mode":"operator","value":"Richland Center","count":1},
 {"name":"Richland Public Library","mode":"wikidata","value":"Q69494153","count":1},
 {"name":"Ripon College","mode":"operator","value":"Ripon College","count":1},
 {"name":"Riverdale High School","mode":"operator","value":"Riverdale High School","count":1},
