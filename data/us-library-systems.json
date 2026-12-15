@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-14","sourceDate":"2026-12-14","boundary":"United States (OSM relation 148838)","totalSystems":2631},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-15","sourceDate":"2026-12-15","boundary":"United States (OSM relation 148838)","totalSystems":2631},
 "systems": [
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
 {"name":"Chicago Public Library","mode":"wikidata","value":"Q1060421","count":82},
@@ -174,6 +174,7 @@
 {"name":"Ann Arbor District Library","mode":"wikidata","value":"Q4766217","count":5},
 {"name":"Boise Public Library","mode":"wikidata","value":"Q60661656","count":5},
 {"name":"Boulder Public Library","mode":"wikidata","value":"Q69470168","count":5},
+{"name":"Brown University","mode":"operator","value":"Brown University","count":5},
 {"name":"Catawba County","mode":"operator","value":"Catawba County","count":5},
 {"name":"Clark University","mode":"operator","value":"Clark University","count":5},
 {"name":"Dallas Public Library","mode":"wikidata","value":"Q5211387","count":5},
@@ -220,7 +221,6 @@
 {"name":"Bellingham Public Library","mode":"wikidata","value":"Q69494136","count":4},
 {"name":"Bowdoin College","mode":"operator","value":"Bowdoin College","count":4},
 {"name":"Brown County Public Library","mode":"wikidata","value":"Q69487516","count":4},
-{"name":"Brown University","mode":"operator","value":"Brown University","count":4},
 {"name":"Butte County Library","mode":"wikidata","value":"Q66369312","count":4},
 {"name":"Calvert County Public Library","mode":"operator","value":"Calvert County Public Library","count":4},
 {"name":"Capital Area District Library","mode":"operator","value":"Capital Area District Library","count":4},
@@ -349,7 +349,7 @@
 {"name":"Town of Woodstock","mode":"operator","value":"Town of Woodstock","count":3},
 {"name":"University of Hartford","mode":"operator","value":"University of Hartford","count":3},
 {"name":"University of Kansas","mode":"operator","value":"University of Kansas","count":3},
-{"name":"University of Miami","mode":"wikidata","value":"Q738258","count":3},
+{"name":"University of Miami Health System","mode":"wikidata","value":"Q738258","count":3},
 {"name":"University of Missouri","mode":"operator","value":"University of Missouri","count":3},
 {"name":"University of North Texas","mode":"operator","value":"University of North Texas","count":3},
 {"name":"University of Oregon","mode":"operator","value":"University of Oregon","count":3},
