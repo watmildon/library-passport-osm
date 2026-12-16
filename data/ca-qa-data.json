@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-15","country":"CA","sourceDate":"2026-12-15","sourceModified":"2026-12-15T06:47:27Z","totalLibraries":2303,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-16","country":"CA","sourceDate":"2026-12-16","sourceModified":"2026-12-16T04:27:35Z","totalLibraries":2305,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -246,7 +246,7 @@
 {"n":"SDG Library","w":null,"c":15},
 {"n":"Sara Dufour","w":null,"c":1},
 {"n":"Saskatoon Public Library","w":"Q7425671","c":2},
-{"n":"School District Number 41 (Burnaby)","w":null,"c":2},
+{"n":"School District Number 41 (Burnaby)","w":null,"c":3},
 {"n":"Scugog Public Library","w":null,"c":1},
 {"n":"Selwyn Public Library","w":null,"c":3},
 {"n":"Severn Township Public Library","w":null,"c":1},
@@ -1769,6 +1769,8 @@
 [null,"n",14368341801,"Bibliothèque Joséphine-Marchand et Le Studio (Chomedy)",10,353,-73.7442,45.5491],
 [null,"n",14410810410,"Eastern Counties Regional Library (ECRL)",6,0,-61.3547,45.6179],
 [null,"n",14472406799,"Nanton Municipal Library",0,0,-113.7743,50.3484],
+[null,"n",14492548071,"Bibliothèque de Lemieux",10,480,-72.1095,46.2958],
+["School District Number 41 (Burnaby)","n",14493690024,"Burnaby North Secondary School Library",1,491,-122.9725,49.2771],
 ["University of British Columbia Library","r",1420041,"Woodward Library",1,507,-123.2476,49.2646],
 [null,"r",3031106,null,1,0,-123.4745,48.4341],
 [null,"r",9072451,"Queen Elizabeth II Library",4,0,-52.7345,47.5717],

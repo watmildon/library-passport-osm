@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125, enriched with Wikidata labels","generated":"2026-12-15","sourceDate":"2026-12-15","boundary":"Canada (OSM relation 1428125)","totalSystems":363},
+"meta": {"source":"Overpass, CA boundary relation 1428125, enriched with Wikidata labels","generated":"2026-12-16","sourceDate":"2026-12-16","boundary":"Canada (OSM relation 1428125)","totalSystems":363},
 "systems": [
 {"name":"Toronto Public Library","mode":"wikidata","value":"Q2901516","count":99},
 {"name":"Vancouver Island Public Library","mode":"wikidata","value":"Q4391945","count":39},
@@ -85,6 +85,7 @@
 {"name":"Pickering Public Library","mode":"operator","value":"Pickering Public Library","count":3},
 {"name":"Pictou-Antigonish Regional Library","mode":"operator","value":"Pictou-Antigonish Regional Library","count":3},
 {"name":"Réseau BIBLIO des Laurentides","mode":"operator","value":"Réseau BIBLIO des Laurentides","count":3},
+{"name":"School District Number 41 (Burnaby)","mode":"operator","value":"School District Number 41 (Burnaby)","count":3},
 {"name":"Selwyn Public Library","mode":"operator","value":"Selwyn Public Library","count":3},
 {"name":"Springwater Public Library","mode":"operator","value":"Springwater Public Library","count":3},
 {"name":"Tay Township Public Library","mode":"operator","value":"Tay Township Public Library","count":3},
@@ -134,7 +135,6 @@
 {"name":"Ramara Township Public Library","mode":"operator","value":"Ramara Township Public Library","count":2},
 {"name":"Russell Public Library","mode":"operator","value":"Russell Public Library","count":2},
 {"name":"Saskatoon Public Library","mode":"wikidata","value":"Q7425671","count":2},
-{"name":"School District Number 41 (Burnaby)","mode":"operator","value":"School District Number 41 (Burnaby)","count":2},
 {"name":"Simon Fraser University","mode":"wikidata","value":"Q58092665","count":2},
 {"name":"Thompson-Nicola Regional Library","mode":"operator","value":"Thompson-Nicola Regional Library","count":2},
 {"name":"Thunder Bay Public Library","mode":"operator","value":"Thunder Bay Public Library","count":2},
