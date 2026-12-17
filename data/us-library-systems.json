@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-16","sourceDate":"2026-12-16","boundary":"United States (OSM relation 148838)","totalSystems":2632},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-17","sourceDate":"2026-12-17","boundary":"United States (OSM relation 148838)","totalSystems":2635},
 "systems": [
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
 {"name":"Chicago Public Library","mode":"wikidata","value":"Q1060421","count":82},
@@ -1005,6 +1005,7 @@
 {"name":"City of Madisonville","mode":"operator","value":"City of Madisonville","count":1},
 {"name":"City of Mandan","mode":"operator","value":"City of Mandan","count":1},
 {"name":"City of Marion","mode":"operator","value":"City of Marion","count":1},
+{"name":"City of Maxwell","mode":"operator","value":"City of Maxwell","count":1},
 {"name":"City of McMinnville","mode":"operator","value":"City of McMinnville","count":1},
 {"name":"City of Michigan","mode":"operator","value":"City of Michigan","count":1},
 {"name":"City of Middleton","mode":"operator","value":"City of Middleton","count":1},
@@ -1563,6 +1564,7 @@
 {"name":"Lake Blackshear Regional Library System","mode":"operator","value":"Lake Blackshear Regional Library System","count":1},
 {"name":"Lake County Libraries","mode":"operator","value":"Lake County Libraries","count":1},
 {"name":"Lake County Library","mode":"operator","value":"Lake County Library","count":1},
+{"name":"Lake County Library District","mode":"operator","value":"Lake County Library District","count":1},
 {"name":"Lake County Public Library System","mode":"operator","value":"Lake County Public Library System","count":1},
 {"name":"Lake Michigan College","mode":"operator","value":"Lake Michigan College","count":1},
 {"name":"Lake Region Public Library","mode":"operator","value":"Lake Region Public Library","count":1},
@@ -2208,6 +2210,7 @@
 {"name":"Tewksbury Public Library","mode":"wikidata","value":"Q69478292","count":1},
 {"name":"Texas Chiropractic College","mode":"operator","value":"Texas Chiropractic College","count":1},
 {"name":"Texas Lutheran University","mode":"operator","value":"Texas Lutheran University","count":1},
+{"name":"Texas State Library and Archives Commission","mode":"operator","value":"Texas State Library and Archives Commission","count":1},
 {"name":"Texas State University","mode":"operator","value":"Texas State University","count":1},
 {"name":"Thaden School","mode":"operator","value":"Thaden School","count":1},
 {"name":"The Bush School","mode":"operator","value":"The Bush School","count":1},

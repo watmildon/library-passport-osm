@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-16","country":"CA","sourceDate":"2026-12-16","sourceModified":"2026-12-16T04:27:35Z","totalLibraries":2305,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-17","country":"CA","sourceDate":"2026-12-17","sourceModified":"2026-12-17T15:56:50Z","totalLibraries":2305,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -2085,7 +2085,7 @@
 [null,"w",241408899,"Rossland Public Library",1,487,-117.7975,49.0771],
 [null,"w",242498452,"Lord Selkirk Regional Comprehensive Secondary School",2,0,-96.8912,50.1397],
 ["Bibliothèque de Québec","w",243854351,"Bibliothèque du Chemin-Royal",10,511,-71.2118,46.8498],
-[null,"w",243983229,"Bibliothèque aux Sources",10,480,-70.8603,47.1181],
+[null,"w",243983229,"Bibliothèque aux Sources",10,480,-70.8603,47.118],
 ["Bibliothèque de Québec","w",244071754,"Bibliothèque Marie-Claire-Blais",10,511,-71.2226,46.8373],
 ["Bibliothèque de Québec","w",244846723,"Bibliothèque Saint-Charles",10,511,-71.2243,46.8237],
 ["Bibliothèque de Québec","w",244857673,"Bibliothèque Saint-Albert",10,511,-71.2435,46.8356],
