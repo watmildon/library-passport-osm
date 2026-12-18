@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-17","sourceDate":"2026-12-17","boundary":"United States (OSM relation 148838)","totalSystems":2635},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-18","sourceDate":"2026-12-18","boundary":"United States (OSM relation 148838)","totalSystems":2635},
 "systems": [
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
 {"name":"Chicago Public Library","mode":"wikidata","value":"Q1060421","count":82},
@@ -1171,7 +1171,7 @@
 {"name":"Converse University","mode":"wikidata","value":"Q5166453","count":1},
 {"name":"Cook County Historical Society","mode":"operator","value":"Cook County Historical Society","count":1},
 {"name":"Corban University","mode":"operator","value":"Corban University","count":1},
-{"name":"Cornell College","mode":"operator","value":"Cornell College","count":1},
+{"name":"Cornell College & City of Mount Vernon","mode":"operator","value":"Cornell College & City of Mount Vernon","count":1},
 {"name":"Cornerstone University","mode":"operator","value":"Cornerstone University","count":1},
 {"name":"Corning Community College","mode":"operator","value":"Corning Community College","count":1},
 {"name":"Corning Inc.","mode":"wikidata","value":"Q5842736","count":1},
