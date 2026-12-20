@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-19","country":"CA","sourceDate":"2026-12-19","sourceModified":"2026-12-19T15:12:36Z","totalLibraries":2305,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-20","country":"CA","sourceDate":"2026-12-20","sourceModified":"2026-12-20T15:31:24Z","totalLibraries":2305,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -1548,7 +1548,7 @@
 [null,"n",12012846781,"Edzo Public Library",5,0,-116.0346,62.78],
 [null,"n",12036014393,"Bibliothèque Raymond-Lévesque",10,486,-73.4026,45.4912],
 [null,"n",12066668401,"Rosseau Library",8,0,-79.6413,45.2576],
-[null,"n",12097099501,"Bibliothèque",10,224,-70.5079,47.4406],
+[null,"n",12097099501,"Bibliothèque",10,483,-70.5079,47.4406],
 [null,"n",12138292433,"McGarry Library",8,64,-79.5796,48.1405],
 ["York University","n",12140613509,"Peter F. Bronfman Business Library",8,10,-79.4984,43.7733],
 ["Pictou-Antigonish Regional Library","n",12161175884,"Trenton Public Library",6,232,-62.639,45.6105],

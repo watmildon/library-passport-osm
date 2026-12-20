@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-19","sourceDate":"2026-12-19","boundary":"United States (OSM relation 148838)","totalSystems":2635},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-20","sourceDate":"2026-12-20","boundary":"United States (OSM relation 148838)","totalSystems":2636},
 "systems": [
 {"name":"New York Public Library","mode":"wikidata","value":"Q219555","count":91},
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
@@ -123,7 +123,6 @@
 {"name":"Salt Lake City Public Library System","mode":"wikidata","value":"Q7405874","count":9},
 {"name":"Scenic Regional Library","mode":"operator","value":"Scenic Regional Library","count":9},
 {"name":"Spartanburg County Public Library System","mode":"wikidata","value":"Q69490427","count":9},
-{"name":"Tulsa City-County Library","mode":"operator","value":"Tulsa City-County Library","count":9},
 {"name":"Volusia County Public Library","mode":"wikidata","value":"Q69471101","count":9},
 {"name":"Clermont County Public Library","mode":"wikidata","value":"Q18149011","count":8},
 {"name":"High Plains Library District","mode":"wikidata","value":"Q69470426","count":8},
@@ -136,6 +135,7 @@
 {"name":"St. Louis Public Library","mode":"operator","value":"St. Louis Public Library","count":8},
 {"name":"Stockton-San Joaquin County Public Library","mode":"wikidata","value":"Q57699024","count":8},
 {"name":"Tacoma Public Library","mode":"wikidata","value":"Q7674007","count":8},
+{"name":"Tulsa City-County Library","mode":"operator","value":"Tulsa City-County Library","count":8},
 {"name":"Washington County Library System","mode":"wikidata","value":"Q69493113","count":8},
 {"name":"West Florida Public Library","mode":"wikidata","value":"Q69471042","count":8},
 {"name":"Columbus Metropolitan Library","mode":"operator","value":"Columbus Metropolitan Library","count":7},
@@ -242,6 +242,7 @@
 {"name":"Glendale Public Library","mode":"wikidata","value":"Q5568380","count":4},
 {"name":"Glendale Public Library","mode":"wikidata","value":"Q69469953","count":4},
 {"name":"Greenville County Library System","mode":"wikidata","value":"Q30257990","count":4},
+{"name":"Haverford College","mode":"operator","value":"Haverford College","count":4},
 {"name":"Heartland Library Cooperative","mode":"wikidata","value":"Q69471121","count":4},
 {"name":"Jefferson County Library District","mode":"wikidata","value":"Q69481414","count":4},
 {"name":"Kalamazoo Public Library","mode":"operator","value":"Kalamazoo Public Library","count":4},
