@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-20","sourceDate":"2026-12-20","boundary":"United States (OSM relation 148838)","totalSystems":2636},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-21","sourceDate":"2026-12-21","boundary":"United States (OSM relation 148838)","totalSystems":2636},
 "systems": [
 {"name":"New York Public Library","mode":"wikidata","value":"Q219555","count":91},
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},

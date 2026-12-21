@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-20","country":"CA","sourceDate":"2026-12-20","sourceModified":"2026-12-20T15:31:24Z","totalLibraries":2305,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-21","country":"CA","sourceDate":"2026-12-21","sourceModified":"2026-12-21T19:08:04Z","totalLibraries":2306,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -2356,6 +2356,7 @@
 [null,"w",587796030,"Colchester - East Hants Public Library",6,487,-63.2788,45.364],
 [null,"w",592363041,"Bibliothèque Albert-Rousseau",10,224,-71.313,46.6547],
 [null,"w",594839917,"Thompson Public Library",2,0,-97.8562,55.7447],
+[null,"w",594856316,null,4,0,-54.8708,48.991],
 ["Smiths Falls Public Library","w",597924083,"Smith Falls Public Library",8,495,-76.0213,44.9033],
 [null,"w",598683157,"Metro Kalyn Community Library",0,0,-112.9278,53.8017],
 ["Lennox & Addington Library","w",599492292,"Lennox & Addington Library - Napanee Branch",8,367,-76.9484,44.2423],
