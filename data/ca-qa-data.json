@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-21","country":"CA","sourceDate":"2026-12-21","sourceModified":"2026-12-21T19:08:04Z","totalLibraries":2306,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-22","country":"CA","sourceDate":"2026-12-22","sourceModified":"2026-12-22T16:56:01Z","totalLibraries":2306,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -421,7 +421,7 @@
 ["Queen's University","n",469636083,"Bracken Health Sciences Library",8,234,-76.4918,44.2245],
 ["Halifax Regional Municipality","n",470088348,"Musquodoboit Harbour Public Library",6,491,-63.1485,44.7864],
 [null,"n",472698335,"Emma Duclos",10,0,-70.7755,47.1384],
-[null,"n",476729672,"Bibliothèque municipale Françoise-Bédard",10,99,-69.5366,47.8374],
+[null,"n",476729672,"Bibliothèque municipale Françoise-Bédard",10,487,-69.5366,47.8374],
 [null,"n",478234503,"Bedford Public Library",6,487,-63.6557,44.7294],
 [null,"n",495773043,"Bibliothèque de Rosemère",10,0,-73.7928,45.6368],
 ["Toronto Public Library","n",495884112,"Toronto Public Library - Guildwood",8,122,-79.1997,43.7469],
@@ -598,7 +598,7 @@
 [null,"n",2149807827,"Smith Library",0,0,-114.0348,55.1596],
 ["Caledon Public Library","n",2150495572,"Caledon Public Library - Inglewood Branch",8,8,-79.9372,43.7997],
 [null,"n",2151168616,"Ste. Anne Library",2,0,-96.6452,49.6699],
-[null,"n",2157946230,"Riverbend Branch - Edmonton Public Library",0,3,-113.5836,53.4682],
+[null,"n",2157946230,"Riverbend Branch - Edmonton Public Library",0,7,-113.5836,53.4682],
 ["Toronto Public Library","n",2159618485,"Toronto Public Library - New Toronto",8,122,-79.5096,43.599],
 ["Toronto Public Library","n",2160319554,"Toronto Public Library - Alderwood",8,254,-79.5474,43.6016],
 [null,"n",2173587130,"Kinuso Library",0,0,-115.436,55.331],

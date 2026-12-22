@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-21","sourceDate":"2026-12-21","boundary":"United States (OSM relation 148838)","totalSystems":2636},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-22","sourceDate":"2026-12-22","boundary":"United States (OSM relation 148838)","totalSystems":2637},
 "systems": [
 {"name":"New York Public Library","mode":"wikidata","value":"Q219555","count":91},
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
@@ -1649,6 +1649,7 @@
 {"name":"Manti City","mode":"operator","value":"Manti City","count":1},
 {"name":"Maranatha Baptist University","mode":"operator","value":"Maranatha Baptist University","count":1},
 {"name":"Marathon County Historical Society","mode":"operator","value":"Marathon County Historical Society","count":1},
+{"name":"Maria College","mode":"operator","value":"Maria College","count":1},
 {"name":"Maria Mitchell Association","mode":"operator","value":"Maria Mitchell Association","count":1},
 {"name":"Marian University","mode":"operator","value":"Marian University","count":1},
 {"name":"Marine Corps University","mode":"wikidata","value":"Q11218","count":1},
