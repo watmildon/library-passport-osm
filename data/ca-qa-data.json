@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-22","country":"CA","sourceDate":"2026-12-22","sourceModified":"2026-12-22T16:56:01Z","totalLibraries":2306,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-23","country":"CA","sourceDate":"2026-12-23","sourceModified":"2026-12-23T16:46:34Z","totalLibraries":2307,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -1771,6 +1771,7 @@
 [null,"n",14472406799,"Nanton Municipal Library",0,0,-113.7743,50.3484],
 [null,"n",14492548071,"Bibliothèque de Lemieux",10,480,-72.1095,46.2958],
 ["School District Number 41 (Burnaby)","n",14493690024,"Burnaby North Secondary School Library",1,491,-122.9725,49.2771],
+[null,"n",14512767832,"Imperial Library",11,0,-105.4367,51.3464],
 ["University of British Columbia Library","r",1420041,"Woodward Library",1,507,-123.2476,49.2646],
 [null,"r",3031106,null,1,0,-123.4745,48.4341],
 [null,"r",9072451,"Queen Elizabeth II Library",4,0,-52.7345,47.5717],
