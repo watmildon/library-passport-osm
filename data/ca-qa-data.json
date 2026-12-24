@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-23","country":"CA","sourceDate":"2026-12-23","sourceModified":"2026-12-23T16:46:34Z","totalLibraries":2307,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-24","country":"CA","sourceDate":"2026-12-24","sourceModified":"2026-12-24T16:37:27Z","totalLibraries":2307,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -2026,7 +2026,7 @@
 ["Toronto Public Library","w",188117081,"Toronto Public Library - Downsview",8,250,-79.482,43.7288],
 [null,"w",188990504,"Thomas H Randall Library",6,0,-64.7142,44.0367],
 ["Ottawa Public Library","w",189115093,"Ottawa Public Library - Sunnyside Branch",8,380,-75.6838,45.3955],
-["Newmarket Public Library","w",191099397,"Newmarket Public Library",8,495,-79.459,44.0533],
+["Newmarket Public Library","w",191099397,"Newmarket Public Library",8,495,-79.4591,44.0534],
 ["Hamilton Public Library","w",191143567,"Hamilton Public Library - Binbrook Branch",8,248,-79.8037,43.1218],
 [null,"w",192526009,"Smithers Public Library",1,359,-127.1752,54.7785],
 ["Caledon Public Library","w",192999321,"Caledon Public Library - Alton Branch",8,104,-80.0642,43.8588],

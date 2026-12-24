@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-23","sourceDate":"2026-12-23","boundary":"United States (OSM relation 148838)","totalSystems":2637},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-24","sourceDate":"2026-12-24","boundary":"United States (OSM relation 148838)","totalSystems":2639},
 "systems": [
 {"name":"New York Public Library","mode":"wikidata","value":"Q219555","count":91},
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
@@ -1182,6 +1182,7 @@
 {"name":"County of Lee","mode":"operator","value":"County of Lee","count":1},
 {"name":"County of Monmouth","mode":"operator","value":"County of Monmouth","count":1},
 {"name":"County of San Mateo","mode":"operator","value":"County of San Mateo","count":1},
+{"name":"County of Trinity","mode":"operator","value":"County of Trinity","count":1},
 {"name":"CPCC","mode":"wikidata","value":"Q5061651","count":1},
 {"name":"Craig Frost Family","mode":"operator","value":"Craig Frost Family","count":1},
 {"name":"Cranbrook Academy of Art","mode":"operator","value":"Cranbrook Academy of Art","count":1},
@@ -1467,6 +1468,7 @@
 {"name":"Hiram College","mode":"operator","value":"Hiram College","count":1},
 {"name":"Historic Rugby","mode":"operator","value":"Historic Rugby","count":1},
 {"name":"Hobart and William Smith Colleges","mode":"wikidata","value":"Q4119316","count":1},
+{"name":"Hodgkins Public Library District","mode":"operator","value":"Hodgkins Public Library District","count":1},
 {"name":"Holden Village","mode":"operator","value":"Holden Village","count":1},
 {"name":"Holderness School","mode":"operator","value":"Holderness School","count":1},
 {"name":"Holy Apostles College and Seminary","mode":"operator","value":"Holy Apostles College and Seminary","count":1},
