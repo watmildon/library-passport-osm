@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838","generated":"2026-12-24","country":"US","sourceDate":"2026-12-24","sourceModified":"2026-12-24T16:32:23Z","totalLibraries":19418,"totalSystems":2653,"plsFiscalYear":"2023"},
+"meta": {"source":"Overpass, US boundary relation 148838","generated":"2026-12-25","country":"US","sourceDate":"2026-12-25","sourceModified":"2026-12-25T16:38:36Z","totalLibraries":19418,"totalSystems":2653,"plsFiscalYear":"2023"},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alabama","Alaska","American Samoa","Arizona","Arkansas","California","Colorado","Connecticut","Delaware","District of Columbia","Florida","Georgia","Guam","Hawaii","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana","Maine","Maryland","Massachusetts","Michigan","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Northern Mariana Islands","Ohio","Oklahoma","Oregon","Pennsylvania","Puerto Rico","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","United States Virgin Islands","Utah","Vermont","Virginia","Washington","West Virginia","Wisconsin","Wyoming"],
 "systems": [
@@ -6489,7 +6489,6 @@
 [null,"n",2295983993,"Alpine Library",55,480,-111.027,43.1614],
 ["Columbia College Chicago","n",2297543240,"Columbia College Chicago Library",15,491,-87.6245,41.8736],
 ["Santa Cruz Public Libraries","n",2300262477,"Scotts Valley Public Library",5,492,-122.0286,37.0497],
-[null,"n",2302867531,"Thomas Township Library",24,0,-84.074,43.4182],
 [null,"n",2303800895,"G. Chastine Flynt Memorial Library",26,480,-90.0637,32.3488],
 ["Capital Area District Libraries","n",2308997565,"Capital Area District Libraries Foster",24,495,-84.5171,42.7346],
 [null,"n",2313443751,"Akron-Summit County Public Library, Mogadore Branch",38,0,-81.3939,41.0472],
@@ -22001,6 +22000,7 @@
 [null,"w",1556691003,"Bossier Parish Libraries - Benton Branch",20,4,-93.7397,32.6801],
 [null,"w",1556691004,"Bossier Parish Libraries - Plain Dealing Branch",20,484,-93.7,32.9068],
 [null,"w",1556691005,"Bossier Parish Libraries - Tooke Branch",20,484,-93.4536,32.4173],
+[null,"w",1557239144,"Thomas Township Library",24,0,-84.074,43.4183],
 [null,"w",1558366505,null,32,0,-74.261,40.7222],
 [null,"w",1558576596,"Oscoda County Library",24,487,-84.0481,44.7254],
 ["Illinois Prairie District Public Library","w",1558726341,"Illinois Prairie District Public Library Germantown Hills",15,494,-89.4744,40.7673],
@@ -23311,7 +23311,7 @@
 {"pq":"Q69480302","pn":"Surrey Township Public Library","pk":"libnet","po":null,"libs":[{"osm":"w1236092594","n":"Surrey Township Public Library","q":"Q69960050","s":24,"pr":"P749","lat":43.8363,"lon":-84.8663}],"st":[24]},
 {"pq":"Q69480304","pn":"Suttons Bay-Bingham District Library","pk":"libnet","po":null,"libs":[{"osm":"w593172189","n":"Suttons Bay Library","q":"Q69960051","s":24,"pr":"P749","lat":44.9778,"lon":-85.649}],"st":[24]},
 {"pq":"Q69480313","pn":"Tecumseh District Library","pk":"libnet","po":null,"libs":[{"osm":"n367814357","n":"Tecumseh District Library","q":"Q69960060","s":24,"pr":"P749","lat":42.0065,"lon":-83.9443}],"st":[24]},
-{"pq":"Q69480321","pn":"Thomas Township Library","pk":"libnet","po":null,"libs":[{"osm":"n2302867531","n":"Thomas Township Library","q":"Q69960077","s":24,"pr":"P749","lat":43.4182,"lon":-84.074}],"st":[24]},
+{"pq":"Q69480321","pn":"Thomas Township Library","pk":"libnet","po":null,"libs":[{"osm":"w1557239144","n":"Thomas Township Library","q":"Q69960077","s":24,"pr":"P749","lat":43.4183,"lon":-84.074}],"st":[24]},
 {"pq":"Q69480336","pn":"Traverse Area District Library","pk":"libnet","po":null,"libs":[{"osm":"w255820818","n":"Kingsley Public Library","q":"Q69960091","s":24,"pr":"P749","lat":44.5833,"lon":-85.5358}],"st":[24]},
 {"pq":"Q69480359","pn":"Vicksburg District Library","pk":"libnet","po":null,"libs":[{"osm":"w389027885","n":"Vicksburg Library","q":"Q69960146","s":24,"pr":"P749","lat":42.1179,"lon":-85.5334}],"st":[24]},
 {"pq":"Q69480365","pn":"Waldron District Library","pk":"libnet","po":null,"libs":[{"osm":"n367814371","n":"Waldron District Library","q":"Q69960147","s":24,"pr":"P749","lat":41.7283,"lon":-84.4186}],"st":[24]},
