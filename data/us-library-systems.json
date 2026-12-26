@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-25","sourceDate":"2026-12-25","boundary":"United States (OSM relation 148838)","totalSystems":2639},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-26","sourceDate":"2026-12-26","boundary":"United States (OSM relation 148838)","totalSystems":2640},
 "systems": [
 {"name":"New York Public Library","mode":"wikidata","value":"Q219555","count":91},
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
@@ -123,6 +123,7 @@
 {"name":"Salt Lake City Public Library System","mode":"wikidata","value":"Q7405874","count":9},
 {"name":"Scenic Regional Library","mode":"operator","value":"Scenic Regional Library","count":9},
 {"name":"Spartanburg County Public Library System","mode":"wikidata","value":"Q69490427","count":9},
+{"name":"Tulsa City-County Library","mode":"operator","value":"Tulsa City-County Library","count":9},
 {"name":"Volusia County Public Library","mode":"wikidata","value":"Q69471101","count":9},
 {"name":"Clermont County Public Library","mode":"wikidata","value":"Q18149011","count":8},
 {"name":"High Plains Library District","mode":"wikidata","value":"Q69470426","count":8},
@@ -135,7 +136,6 @@
 {"name":"St. Louis Public Library","mode":"operator","value":"St. Louis Public Library","count":8},
 {"name":"Stockton-San Joaquin County Public Library","mode":"wikidata","value":"Q57699024","count":8},
 {"name":"Tacoma Public Library","mode":"wikidata","value":"Q7674007","count":8},
-{"name":"Tulsa City-County Library","mode":"operator","value":"Tulsa City-County Library","count":8},
 {"name":"Washington County Library System","mode":"wikidata","value":"Q69493113","count":8},
 {"name":"West Florida Public Library","mode":"wikidata","value":"Q69471042","count":8},
 {"name":"Columbus Metropolitan Library","mode":"operator","value":"Columbus Metropolitan Library","count":7},
@@ -1548,6 +1548,7 @@
 {"name":"Ketchikan Gateway Borough","mode":"operator","value":"Ketchikan Gateway Borough","count":1},
 {"name":"Keystone College","mode":"wikidata","value":"Q6398457","count":1},
 {"name":"Kimberly-Little Chute Public Library","mode":"operator","value":"Kimberly-Little Chute Public Library","count":1},
+{"name":"Kinchafoonee Regional Library System","mode":"operator","value":"Kinchafoonee Regional Library System","count":1},
 {"name":"King University","mode":"operator","value":"King University","count":1},
 {"name":"King's College","mode":"operator","value":"King's College","count":1},
 {"name":"Kings County Library","mode":"wikidata","value":"Q66369337","count":1},
