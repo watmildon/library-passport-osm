@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-26","sourceDate":"2026-12-26","boundary":"United States (OSM relation 148838)","totalSystems":2640},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-27","sourceDate":"2026-12-27","boundary":"United States (OSM relation 148838)","totalSystems":2640},
 "systems": [
 {"name":"New York Public Library","mode":"wikidata","value":"Q219555","count":91},
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
@@ -55,8 +55,8 @@
 {"name":"Lake Agassiz Regional Library","mode":"wikidata","value":"Q69480699","count":19},
 {"name":"Monroe County Library System","mode":"wikidata","value":"Q108636649","count":19},
 {"name":"Oakland Public Library","mode":"wikidata","value":"Q1090829","count":19},
-{"name":"Salt Lake County Library Services","mode":"wikidata","value":"Q7405884","count":19},
 {"name":"Pierce County Library System","mode":"wikidata","value":"Q7191789","count":18},
+{"name":"Salt Lake County Library Services","mode":"wikidata","value":"Q7405884","count":18},
 {"name":"Jacksonville Public Library","mode":"wikidata","value":"Q69471028","count":17},
 {"name":"Palm Beach County Library System","mode":"wikidata","value":"Q7127985","count":17},
 {"name":"Phoenix Public Library","mode":"wikidata","value":"Q7186963","count":17},

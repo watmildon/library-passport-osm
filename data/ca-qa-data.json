@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-26","country":"CA","sourceDate":"2026-12-26","sourceModified":"2026-12-26T15:50:13Z","totalLibraries":2307,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-27","country":"CA","sourceDate":"2026-12-27","sourceModified":"2026-12-27T16:19:06Z","totalLibraries":2308,"totalSystems":364},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -1780,6 +1780,7 @@
 ["University of Toronto","r",14756874,"Gerstein Science Information Centre",8,127,-79.3936,43.6621],
 ["Burnaby Public Library","r",15738275,"Bob Prittie Metrotown Library",1,511,-123.0065,49.2282],
 [null,"r",20258014,"Bibliothèque Maisonneuve",10,487,-73.5406,45.5506],
+["Ville de Dollard-des-Ormeaux","r",23164031,"Bibliothèque publique de Dollard-des-Ormeaux",10,492,-73.8088,45.4845],
 ["Queen's University","w",5144761,"Douglas Library",8,235,-76.495,44.2274],
 ["Queen's University","w",5144799,"Stauffer Library",8,235,-76.4962,44.2285],
 ["University of Toronto","w",7991747,"Robarts Library",8,510,-79.3996,43.6644],
@@ -2286,7 +2287,6 @@
 ["Calgary Public Library","w",496824026,"Calgary Central Library",0,382,-114.055,51.0455],
 ["Lambton County Library","w",497250446,"Lambton County Library - Wyoming",8,505,-82.1183,42.9496],
 [null,"w",498981629,"Laval Goupil Public Library",3,96,-64.7246,47.7453],
-["Ville de Dollard-des-Ormeaux","w",499511389,"Bibliothèque publique de Dollard-des-Ormeaux",10,492,-73.8088,45.4845],
 [null,"w",499975477,"Essex County Library, Kingsville Branch",8,480,-82.7417,42.0382],
 ["Bibliothèque de Québec","w",500991908,"Bibliothèque Claire-Martin",10,510,-71.2176,46.8109],
 ["Kingston Frontenac Public Library","w",501511153,"Kingston Frontenac Public Library - Sydenham Branch",8,511,-76.5948,44.4117],
@@ -2675,7 +2675,8 @@
 [null,"w",1560156658,null,0,0,-111.44,49.4793],
 [null,"w",1562608636,"Nashwaaksis Library",3,0,-66.6425,45.9849],
 [null,"w",1570243106,"La Maison Socio-Culturelle",10,480,-72.4707,46.5627],
-[null,"w",1576278665,null,4,0,-53.9895,47.7566]
+[null,"w",1576278665,null,4,0,-53.9895,47.7566],
+[null,"w",1597911706,"Biliothèque Ritchot Library",2,0,-97.1829,49.5673]
 ],
 "collisions": [
 {"a":"Region Of Waterloo Library","b":"Region of Waterloo Library","ca":9,"cb":1,"aw":false,"bw":false,"lev":0},
