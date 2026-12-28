@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-27","country":"CA","sourceDate":"2026-12-27","sourceModified":"2026-12-27T16:19:06Z","totalLibraries":2308,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2026-12-28","country":"CA","sourceDate":"2026-12-28","sourceModified":"2026-12-28T20:01:34Z","totalLibraries":2308,"totalSystems":364,"degraded":true},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -1636,7 +1636,7 @@
 [null,"n",12771842002,"LALA: Bridge River Library",1,359,-122.2437,50.7293],
 [null,"n",12771842103,"Nakusp Public Library",1,359,-117.8062,50.2402],
 [null,"n",12772914101,"Outillerie Rimouski",10,354,-68.5243,48.453],
-[null,"n",12775749932,"Renaud Bray",10,2,-73.6476,45.5297],
+[null,"n",12775749932,"Renaud Bray",10,2,-73.6474,45.5297],
 [null,"n",12782328001,"ORL: Armstrong",1,359,-119.185,50.4462],
 [null,"n",12786836379,"Regina Public Library - Regent Place Branch",11,0,-104.617,50.4733],
 [null,"n",12790552103,"Eckhardt-Gramatté Music Library",2,0,-97.1316,49.8082],
