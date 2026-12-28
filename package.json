@@ -17,5 +17,5 @@
     "test:unnamed": "node --test scripts/unnamed-pairs.test.mjs",
     "test:overpass": "node --test scripts/overpass-source.test.mjs"
   },
-  "license": "CC0-1.0"
+  "license": "MIT"
 }

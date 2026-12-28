@@ -37,3 +37,14 @@ wrong, you can fix it directly on OpenStreetMap and it'll show up here.
 
 Map data © OpenStreetMap contributors. Basemap by
 [OpenFreeMap](https://openfreemap.org/) / OpenMapTiles.
+
+## License
+
+The code is [MIT](LICENSE). The data keeps its own terms, listed in
+[ATTRIBUTION.md](ATTRIBUTION.md).
+
+Two libraries are bundled in `vendor/`, with their licence texts in [licenses/](licenses/):
+
+- [opening_hours.js](https://github.com/opening-hours/opening_hours.js) 3.14.0, LGPL-3.0-only.
+  The only change is that it imports SunCalc from the local `suncalc-shim.js`.
+- [SunCalc](https://github.com/mourner/suncalc) 1.9.0, BSD 2-Clause.
