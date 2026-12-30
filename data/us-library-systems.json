@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-29","sourceDate":"2026-12-29","boundary":"United States (OSM relation 148838)","totalSystems":2640},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-30","sourceDate":"2026-12-30","boundary":"United States (OSM relation 148838)","totalSystems":2641},
 "systems": [
 {"name":"New York Public Library","mode":"wikidata","value":"Q219555","count":91},
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
@@ -2048,6 +2048,7 @@
 {"name":"Sand Point School","mode":"operator","value":"Sand Point School","count":1},
 {"name":"Sandhills Regional Library System","mode":"operator","value":"Sandhills Regional Library System","count":1},
 {"name":"Sandisfield Public Library","mode":"wikidata","value":"Q69478175","count":1},
+{"name":"Sanilac District Library","mode":"operator","value":"Sanilac District Library","count":1},
 {"name":"Santa Barbara City College","mode":"operator","value":"Santa Barbara City College","count":1},
 {"name":"Santa Barbara County Genealogical Society","mode":"operator","value":"Santa Barbara County Genealogical Society","count":1},
 {"name":"Santa Cruz Public Libraries","mode":"wikidata","value":"Q66369382","count":1},
