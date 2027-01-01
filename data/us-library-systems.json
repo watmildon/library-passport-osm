@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2026-12-31","sourceDate":"2026-12-31","boundary":"United States (OSM relation 148838)","totalSystems":2641},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2027-01-01","sourceDate":"2027-01-01","boundary":"United States (OSM relation 148838)","totalSystems":2642},
 "systems": [
 {"name":"New York Public Library","mode":"wikidata","value":"Q219555","count":91},
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
@@ -1413,6 +1413,7 @@
 {"name":"Great Neck Library","mode":"operator","value":"Great Neck Library","count":1},
 {"name":"Great Neck Library District","mode":"wikidata","value":"Q69485957","count":1},
 {"name":"Greece Public Library","mode":"wikidata","value":"Q69486429","count":1},
+{"name":"Green Hills Public Library District","mode":"operator","value":"Green Hills Public Library District","count":1},
 {"name":"Green River College","mode":"operator","value":"Green River College","count":1},
 {"name":"Greene County Library","mode":"operator","value":"Greene County Library","count":1},
 {"name":"Greene County Public Library","mode":"wikidata","value":"Q5603851","count":1},
