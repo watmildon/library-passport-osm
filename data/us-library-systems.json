@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2027-01-01","sourceDate":"2027-01-01","boundary":"United States (OSM relation 148838)","totalSystems":2642},
+"meta": {"source":"Overpass, US boundary relation 148838, enriched with Wikidata labels","generated":"2027-01-02","sourceDate":"2027-01-02","boundary":"United States (OSM relation 148838)","totalSystems":2643},
 "systems": [
 {"name":"New York Public Library","mode":"wikidata","value":"Q219555","count":91},
 {"name":"LA County Library","mode":"wikidata","value":"Q5177889","count":88},
@@ -2437,6 +2437,7 @@
 {"name":"University of California, Santa Barbara","mode":"wikidata","value":"Q263064","count":1},
 {"name":"University of Central Arkansas","mode":"operator","value":"University of Central Arkansas","count":1},
 {"name":"University of Central Missouri","mode":"operator","value":"University of Central Missouri","count":1},
+{"name":"University of Central Oklahoma","mode":"operator","value":"University of Central Oklahoma","count":1},
 {"name":"University of Charleston","mode":"wikidata","value":"Q117251","count":1},
 {"name":"University of Colorado Colorado Springs","mode":"operator","value":"University of Colorado Colorado Springs","count":1},
 {"name":"University of Colorado Denver","mode":"operator","value":"University of Colorado Denver","count":1},

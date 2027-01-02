@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125, enriched with Wikidata labels","generated":"2027-01-01","sourceDate":"2027-01-01","boundary":"Canada (OSM relation 1428125)","totalSystems":363},
+"meta": {"source":"Overpass, CA boundary relation 1428125, enriched with Wikidata labels","generated":"2027-01-02","sourceDate":"2027-01-02","boundary":"Canada (OSM relation 1428125)","totalSystems":364},
 "systems": [
 {"name":"Toronto Public Library","mode":"wikidata","value":"Q2901516","count":99},
 {"name":"Vancouver Island Public Library","mode":"wikidata","value":"Q4391945","count":39},
@@ -287,6 +287,7 @@
 {"name":"RPL","mode":"operator","value":"RPL","count":1},
 {"name":"SAIT","mode":"operator","value":"SAIT","count":1},
 {"name":"Sara Dufour","mode":"operator","value":"Sara Dufour","count":1},
+{"name":"Sault Ste. Marie Public Library","mode":"operator","value":"Sault Ste. Marie Public Library","count":1},
 {"name":"Scugog Public Library","mode":"operator","value":"Scugog Public Library","count":1},
 {"name":"Severn Township Public Library","mode":"operator","value":"Severn Township Public Library","count":1},
 {"name":"Shelburne Public Library","mode":"operator","value":"Shelburne Public Library","count":1},

@@ -1,5 +1,5 @@
 {
-"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2027-01-01","country":"CA","sourceDate":"2027-01-01","sourceModified":"2027-01-01T17:26:36Z","totalLibraries":2309,"totalSystems":364},
+"meta": {"source":"Overpass, CA boundary relation 1428125","generated":"2027-01-02","country":"CA","sourceDate":"2027-01-02","sourceModified":"2027-01-02T16:17:20Z","totalLibraries":2310,"totalSystems":365},
 "tags": ["phone","website","opening_hours","operator","operator:wikidata","addr:housenumber","addr:street","addr:city","addr:postcode"],
 "states": ["Alberta","British Columbia","Manitoba","New Brunswick","Newfoundland and Labrador","Northwest Territories","Nova Scotia","Nunavut","Ontario","Prince Edward Island","Quebec","Saskatchewan","Yukon"],
 "systems": [
@@ -246,6 +246,7 @@
 {"n":"SDG Library","w":null,"c":15},
 {"n":"Sara Dufour","w":null,"c":1},
 {"n":"Saskatoon Public Library","w":"Q7425671","c":2},
+{"n":"Sault Ste. Marie Public Library","w":null,"c":1},
 {"n":"School District Number 41 (Burnaby)","w":null,"c":3},
 {"n":"Scugog Public Library","w":null,"c":1},
 {"n":"Selwyn Public Library","w":null,"c":3},
@@ -2677,7 +2678,8 @@
 [null,"w",1562608636,"Nashwaaksis Library",3,0,-66.6425,45.9849],
 [null,"w",1570243106,"La Maison Socio-Culturelle",10,480,-72.4707,46.5627],
 [null,"w",1576278665,null,4,0,-53.9895,47.7566],
-[null,"w",1597911706,"Biliothèque Ritchot Library",2,0,-97.1829,49.5673]
+[null,"w",1597911706,"Biliothèque Ritchot Library",2,0,-97.1829,49.5673],
+["Sault Ste. Marie Public Library","w",1599330718,"Sault Ste. Marie Public Library - North Branch",8,108,-84.324,46.5348]
 ],
 "collisions": [
 {"a":"Region Of Waterloo Library","b":"Region of Waterloo Library","ca":9,"cb":1,"aw":false,"bw":false,"lev":0},
